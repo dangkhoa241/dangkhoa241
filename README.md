@@ -67,8 +67,6 @@ I build data platforms, full-stack web apps and LLM-powered tools, and I use AI 
 ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
-<a href="https://github.com/dangkhoa241">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dangkhoa241&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dangkhoa241&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <img height="180em" src="profile-summary-card-output/github/3-stats.svg" alt="GitHub stats"/>
+  <img height="180em" src="profile-summary-card-output/github/2-most-commit-language.svg" alt="Most used languages"/>
 </p>
